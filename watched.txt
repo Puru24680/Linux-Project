@@ -1,0 +1,2 @@
+This file is watched by sysmon's file integrity check.
+Edit it during a demo to trigger a CRIT alert.
